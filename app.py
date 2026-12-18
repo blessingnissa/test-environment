@@ -18,8 +18,8 @@ st.set_page_config(
 # --------------------------
 @st.cache_data
 def load_data():
-    movies = pd.read_csv("./data/raw/movies.csv")
-    ratings = pd.read_csv("./data/raw/ratings.csv")
+    movies = pd.read_csv("./movies.csv")
+    ratings = pd.read_csv("./ratings.csv")
     return movies, ratings
 
 
